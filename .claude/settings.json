@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "yfinance": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "mcp/yfinance_mcp.py"],
+      "cwd": "/home/act/projetos/acoes-analyzer-agent"
+    }
+  }
+}
